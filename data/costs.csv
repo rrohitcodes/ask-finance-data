@@ -1,0 +1,481 @@
+month,region,cost_type,actual,budget
+2023-01,Brazil,Freight,343.2,355.3
+2023-01,Brazil,IT,233,234
+2023-01,Brazil,Marketing,297,306
+2023-01,Brazil,Raw materials,1273.7,1269
+2023-01,Brazil,Staff,1013.9,990
+2023-01,Europe,Freight,484.8,504
+2023-01,Europe,IT,310.9,312
+2023-01,Europe,Marketing,408.3,408
+2023-01,Europe,Raw materials,1812.5,1800
+2023-01,Europe,Staff,1356.2,1320
+2023-01,India,Freight,264.3,258.7
+2023-01,India,IT,190.3,182
+2023-01,India,Marketing,234,238
+2023-01,India,Raw materials,967.1,924
+2023-01,India,Staff,768.2,770
+2023-01,North America,Freight,571.9,546
+2023-01,North America,IT,329.3,338
+2023-01,North America,Marketing,455.2,442
+2023-01,North America,Raw materials,2009.3,1950
+2023-01,North America,Staff,1451.5,1430
+2023-02,Brazil,Freight,347,356.4
+2023-02,Brazil,IT,234.8,234.7
+2023-02,Brazil,Marketing,309.6,306.9
+2023-02,Brazil,Raw materials,1313.5,1272.8
+2023-02,Brazil,Staff,974.5,993
+2023-02,Europe,Freight,536.4,551
+2023-02,Europe,IT,326,312.9
+2023-02,Europe,Marketing,403.4,409.2
+2023-02,Europe,Raw materials,2051,1967.9
+2023-02,Europe,Staff,1311.2,1324
+2023-02,India,Freight,269.4,259.5
+2023-02,India,IT,178.4,182.5
+2023-02,India,Marketing,241.1,238.7
+2023-02,India,Raw materials,923.1,926.8
+2023-02,India,Staff,755.4,772.3
+2023-02,North America,Freight,583.2,580.5
+2023-02,North America,IT,343.2,339
+2023-02,North America,Marketing,447,443.3
+2023-02,North America,Raw materials,1976,2073.2
+2023-02,North America,Staff,1437.8,1434.3
+2023-03,Brazil,Freight,343,346
+2023-03,Brazil,IT,237.3,235.4
+2023-03,Brazil,Marketing,311.4,307.8
+2023-03,Brazil,Raw materials,1278.9,1235.9
+2023-03,Brazil,Staff,983.5,995.9
+2023-03,Europe,Freight,584.3,583.1
+2023-03,Europe,IT,303.8,313.9
+2023-03,Europe,Marketing,390.9,410.4
+2023-03,Europe,Raw materials,2017.9,2082.4
+2023-03,Europe,Staff,1339.6,1327.9
+2023-03,India,Freight,258.3,269.1
+2023-03,India,IT,178.7,183.1
+2023-03,India,Marketing,249,239.4
+2023-03,India,Raw materials,929.8,961.2
+2023-03,India,Staff,792.4,774.6
+2023-03,North America,Freight,600.2,631.7
+2023-03,North America,IT,342.4,340
+2023-03,North America,Marketing,427.6,444.7
+2023-03,North America,Raw materials,2248.2,2256
+2023-03,North America,Staff,1443,1438.6
+2023-04,Brazil,Freight,357.5,347.1
+2023-04,Brazil,IT,241.7,236.1
+2023-04,Brazil,Marketing,307.4,308.8
+2023-04,Brazil,Raw materials,1201.3,1239.6
+2023-04,Brazil,Staff,982.1,998.9
+2023-04,Europe,Freight,558.4,569.6
+2023-04,Europe,IT,313.1,314.8
+2023-04,Europe,Marketing,431.4,411.7
+2023-04,Europe,Raw materials,2082,2034.1
+2023-04,Europe,Staff,1390.3,1331.9
+2023-04,India,Freight,301.5,287.7
+2023-04,India,IT,175.1,183.6
+2023-04,India,Marketing,240.5,240.1
+2023-04,India,Raw materials,1008.9,1027.7
+2023-04,India,Staff,783,776.9
+2023-04,North America,Freight,679.2,650.1
+2023-04,North America,IT,332.8,341
+2023-04,North America,Marketing,433.3,446
+2023-04,North America,Raw materials,2262.4,2321.7
+2023-04,North America,Staff,1413.6,1442.9
+2023-05,Brazil,Freight,344.4,359.6
+2023-05,Brazil,IT,245,236.8
+2023-05,Brazil,Marketing,312,309.7
+2023-05,Brazil,Raw materials,1234.7,1284.2
+2023-05,Brazil,Staff,980.9,1001.9
+2023-05,Europe,Freight,529.1,540.7
+2023-05,Europe,IT,329.4,315.7
+2023-05,Europe,Marketing,393.8,412.9
+2023-05,Europe,Raw materials,1985.1,1930.9
+2023-05,Europe,Staff,1272.7,1335.8
+2023-05,India,Freight,311.6,324.3
+2023-05,India,IT,193.2,184.2
+2023-05,India,Marketing,237.1,240.9
+2023-05,India,Raw materials,1189.9,1158.2
+2023-05,India,Staff,797.5,779.2
+2023-05,North America,Freight,596.8,602.3
+2023-05,North America,IT,348.4,342.1
+2023-05,North America,Marketing,427.7,447.3
+2023-05,North America,Raw materials,2129,2151
+2023-05,North America,Staff,1494.5,1447.2
+2023-06,Brazil,Freight,380.3,372.2
+2023-06,Brazil,IT,225.8,237.5
+2023-06,Brazil,Marketing,321.4,310.6
+2023-06,Brazil,Raw materials,1265.5,1329.1
+2023-06,Brazil,Staff,1051.9,1004.9
+2023-06,Europe,Freight,519.9,511.6
+2023-06,Europe,IT,326.8,316.7
+2023-06,Europe,Marketing,395.6,414.1
+2023-06,Europe,Raw materials,1839.7,1827
+2023-06,Europe,Staff,1307.9,1339.8
+2023-06,India,Freight,351.6,352.1
+2023-06,India,IT,188.4,184.7
+2023-06,India,Marketing,245.5,241.6
+2023-06,India,Raw materials,1240.6,1257.6
+2023-06,India,Staff,805.9,781.6
+2023-06,North America,Freight,563.7,554.2
+2023-06,North America,IT,346.7,343.1
+2023-06,North America,Marketing,441.9,448.6
+2023-06,North America,Raw materials,1943.9,1979.2
+2023-06,North America,Staff,1461.1,1451.4
+2023-07,Brazil,Freight,391.6,396.3
+2023-07,Brazil,IT,249.8,238.2
+2023-07,Brazil,Marketing,298.2,311.5
+2023-07,Brazil,Raw materials,1408.4,1415.5
+2023-07,Brazil,Staff,973.1,1007.8
+2023-07,Europe,Freight,491.9,482.3
+2023-07,Europe,IT,317.4,317.6
+2023-07,Europe,Marketing,409.4,415.3
+2023-07,Europe,Raw materials,1668.7,1722.5
+2023-07,Europe,Staff,1355.4,1343.8
+2023-07,India,Freight,352.5,353.2
+2023-07,India,IT,188.7,185.3
+2023-07,India,Marketing,244.3,242.3
+2023-07,India,Raw materials,1319.3,1261.3
+2023-07,India,Staff,802.7,783.9
+2023-07,North America,Freight,517.3,522.5
+2023-07,North America,IT,332.5,344.1
+2023-07,North America,Marketing,443.4,450
+2023-07,North America,Raw materials,1795.1,1866
+2023-07,North America,Staff,1398.7,1455.7
+2023-08,Brazil,Freight,417.2,420.7
+2023-08,Brazil,IT,250.6,238.9
+2023-08,Brazil,Marketing,311.6,312.4
+2023-08,Brazil,Raw materials,1449.2,1502.4
+2023-08,Brazil,Staff,997.2,1010.8
+2023-08,Europe,Freight,486,468.3
+2023-08,Europe,IT,326.9,318.6
+2023-08,Europe,Marketing,414.5,416.6
+2023-08,Europe,Raw materials,1625.9,1672.4
+2023-08,Europe,Staff,1302.4,1347.7
+2023-08,India,Freight,332.6,327.2
+2023-08,India,IT,181.4,185.8
+2023-08,India,Marketing,231.5,243
+2023-08,India,Raw materials,1130.6,1168.5
+2023-08,India,Staff,762,786.2
+2023-08,North America,Freight,487.9,507.3
+2023-08,North America,IT,331.1,345.1
+2023-08,North America,Marketing,431.1,451.3
+2023-08,North America,Raw materials,1849.1,1811.8
+2023-08,North America,Staff,1485.7,1460
+2023-09,Brazil,Freight,424.9,445.1
+2023-09,Brazil,IT,233.3,239.6
+2023-09,Brazil,Marketing,320.5,313.3
+2023-09,Brazil,Raw materials,1611.5,1589.8
+2023-09,Brazil,Staff,1047.5,1013.8
+2023-09,Europe,Freight,476.2,485.1
+2023-09,Europe,IT,331.8,319.5
+2023-09,Europe,Marketing,436,417.8
+2023-09,Europe,Raw materials,1758.7,1732.6
+2023-09,Europe,Staff,1320.2,1351.7
+2023-09,India,Freight,312,301.1
+2023-09,India,IT,184.2,186.4
+2023-09,India,Marketing,240,243.7
+2023-09,India,Raw materials,1025.8,1075.2
+2023-09,India,Staff,764.4,788.5
+2023-09,North America,Freight,494,508.8
+2023-09,North America,IT,341.9,346.1
+2023-09,North America,Marketing,462.6,452.6
+2023-09,North America,Raw materials,1811.1,1817.1
+2023-09,North America,Staff,1512.4,1464.3
+2023-10,Brazil,Freight,424.3,434.8
+2023-10,Brazil,IT,236.6,240.3
+2023-10,Brazil,Marketing,319.5,314.3
+2023-10,Brazil,Raw materials,1493.7,1552.8
+2023-10,Brazil,Staff,1019.8,1016.7
+2023-10,Europe,Freight,462.9,486.6
+2023-10,Europe,IT,324.1,320.4
+2023-10,Europe,Marketing,683.2,419
+2023-10,Europe,Raw materials,1680.4,1737.7
+2023-10,Europe,Staff,1304.9,1355.6
+2023-10,India,Freight,295.4,292.9
+2023-10,India,IT,191.8,186.9
+2023-10,India,Marketing,233.7,244.4
+2023-10,India,Raw materials,1071.3,1046
+2023-10,India,Staff,828.3,790.8
+2023-10,North America,Freight,510.1,510.3
+2023-10,North America,IT,347.1,347.1
+2023-10,North America,Marketing,465.4,453.9
+2023-10,North America,Raw materials,1877.2,1822.4
+2023-10,North America,Staff,1413.2,1468.6
+2023-11,Brazil,Freight,405.9,401
+2023-11,Brazil,IT,243.8,241
+2023-11,Brazil,Marketing,308.2,315.2
+2023-11,Brazil,Raw materials,1437.3,1432.2
+2023-11,Brazil,Staff,1004.5,1019.7
+2023-11,Europe,Freight,491.6,472.4
+2023-11,Europe,IT,328.8,321.4
+2023-11,Europe,Marketing,435.7,420.2
+2023-11,Europe,Raw materials,1762.7,1687.1
+2023-11,Europe,Staff,1427.1,1359.6
+2023-11,India,Freight,292.8,284.7
+2023-11,India,IT,184.9,187.5
+2023-11,India,Marketing,248.1,245.1
+2023-11,India,Raw materials,990.4,1016.6
+2023-11,India,Staff,800.8,793.1
+2023-11,North America,Freight,516.8,511.8
+2023-11,North America,IT,362.9,348.1
+2023-11,North America,Marketing,465.2,455.3
+2023-11,North America,Raw materials,1835.3,1827.7
+2023-11,North America,Staff,1477.7,1472.9
+2023-12,Brazil,Freight,363.8,378.8
+2023-12,Brazil,IT,243.3,241.7
+2023-12,Brazil,Marketing,317.8,316.1
+2023-12,Brazil,Raw materials,1357,1352.7
+2023-12,Brazil,Staff,1008.3,1022.7
+2023-12,Europe,Freight,481,489.4
+2023-12,Europe,IT,315.3,322.3
+2023-12,Europe,Marketing,435.1,421.5
+2023-12,Europe,Raw materials,1727.4,1747.8
+2023-12,Europe,Staff,1313,1363.6
+2023-12,India,Freight,287.1,276.4
+2023-12,India,IT,195.5,188
+2023-12,India,Marketing,251.3,245.9
+2023-12,India,Raw materials,948,987
+2023-12,India,Staff,811.5,795.4
+2023-12,North America,Freight,508.3,530.2
+2023-12,North America,IT,345.5,349.2
+2023-12,North America,Marketing,454.6,456.6
+2023-12,North America,Raw materials,1942.7,1893.5
+2023-12,North America,Staff,1486.1,1477.2
+2024-01,Brazil,Freight,362.8,368.1
+2024-01,Brazil,IT,242.4,242.4
+2024-01,Brazil,Marketing,319.5,317
+2024-01,Brazil,Raw materials,1321,1314.7
+2024-01,Brazil,Staff,994.3,1025.6
+2024-01,Europe,Freight,978.8,522.1
+2024-01,Europe,IT,318.8,323.2
+2024-01,Europe,Marketing,425.9,422.7
+2024-01,Europe,Raw materials,1833.2,1864.8
+2024-01,Europe,Staff,1389.7,1367.5
+2024-01,India,Freight,272.4,268
+2024-01,India,IT,179.2,188.6
+2024-01,India,Marketing,246.1,246.6
+2024-01,India,Raw materials,956.4,957.3
+2024-01,India,Staff,799.2,797.7
+2024-01,North America,Freight,592.9,565.7
+2024-01,North America,IT,364.3,350.2
+2024-01,North America,Marketing,466.2,457.9
+2024-01,North America,Raw materials,2054.5,2020.2
+2024-01,North America,Staff,1504.4,1481.5
+2024-02,Brazil,Freight,369.7,369.2
+2024-02,Brazil,IT,249.2,243.1
+2024-02,Brazil,Marketing,330.9,317.9
+2024-02,Brazil,Raw materials,1294.5,1318.5
+2024-02,Brazil,Staff,982.6,1028.6
+2024-02,Europe,Freight,1074.3,570.8
+2024-02,Europe,IT,329.1,324.2
+2024-02,Europe,Marketing,430.6,423.9
+2024-02,Europe,Raw materials,2047.5,2038.5
+2024-02,Europe,Staff,1371.5,1371.5
+2024-02,India,Freight,274.5,268.8
+2024-02,India,IT,187.1,189.1
+2024-02,India,Marketing,255.5,247.3
+2024-02,India,Raw materials,973.2,960
+2024-02,India,Staff,807.7,800
+2024-02,North America,Freight,578.3,601.3
+2024-02,North America,IT,333.8,351.2
+2024-02,North America,Marketing,471.6,459.2
+2024-02,North America,Raw materials,2175.1,2147.6
+2024-02,North America,Staff,1518.5,1485.8
+2024-03,Brazil,Freight,362.3,358.4
+2024-03,Brazil,IT,244.8,243.8
+2024-03,Brazil,Marketing,316.1,318.9
+2024-03,Brazil,Raw materials,1300,1280.1
+2024-03,Brazil,Staff,1006.1,1031.6
+2024-03,Europe,Freight,883.1,603.9
+2024-03,Europe,IT,334.2,325.1
+2024-03,Europe,Marketing,413,425.1
+2024-03,Europe,Raw materials,2255.7,2156.9
+2024-03,Europe,Staff,1362.2,1375.4
+2024-03,India,Freight,290.5,278.8
+2024-03,India,IT,196.8,189.6
+2024-03,India,Marketing,248.5,248
+2024-03,India,Raw materials,956.3,995.6
+2024-03,India,Staff,806.6,802.3
+2024-03,North America,Freight,679.7,654.3
+2024-03,North America,IT,340.7,352.2
+2024-03,North America,Marketing,482.8,460.6
+2024-03,North America,Raw materials,2349.3,2336.7
+2024-03,North America,Staff,1504.1,1490.1
+2024-04,Brazil,Freight,374.3,359.5
+2024-04,Brazil,IT,233.4,244.5
+2024-04,Brazil,Marketing,314.7,319.8
+2024-04,Brazil,Raw materials,1228.1,1283.8
+2024-04,Brazil,Staff,1082.9,1034.6
+2024-04,Europe,Freight,718.7,589.9
+2024-04,Europe,IT,328.5,326
+2024-04,Europe,Marketing,425.2,426.4
+2024-04,Europe,Raw materials,2205.3,2106.7
+2024-04,Europe,Staff,1341.5,1379.4
+2024-04,India,Freight,302.5,298
+2024-04,India,IT,195.1,190.2
+2024-04,India,Marketing,254.6,248.7
+2024-04,India,Raw materials,1029.6,1064.3
+2024-04,India,Staff,800,804.7
+2024-04,North America,Freight,699.8,673.3
+2024-04,North America,IT,356.5,353.2
+2024-04,North America,Marketing,484.7,461.9
+2024-04,North America,Raw materials,2464.7,2404.5
+2024-04,North America,Staff,1535.6,1494.4
+2024-05,Brazil,Freight,370.9,372.4
+2024-05,Brazil,IT,250.9,245.2
+2024-05,Brazil,Marketing,313.5,320.7
+2024-05,Brazil,Raw materials,1310.5,1329.9
+2024-05,Brazil,Staff,1039.4,1037.5
+2024-05,Europe,Freight,536.7,559.9
+2024-05,Europe,IT,340.5,327
+2024-05,Europe,Marketing,444.2,427.6
+2024-05,Europe,Raw materials,1970.2,1999.6
+2024-05,Europe,Staff,1324.2,1383.4
+2024-05,India,Freight,344.5,335.8
+2024-05,India,IT,197.3,190.7
+2024-05,India,Marketing,260.3,249.4
+2024-05,India,Raw materials,1149,1199.4
+2024-05,India,Staff,846.5,807
+2024-05,North America,Freight,602.7,623.7
+2024-05,North America,IT,354.4,354.2
+2024-05,North America,Marketing,450.1,463.2
+2024-05,North America,Raw materials,2321.3,2227.5
+2024-05,North America,Staff,1491.9,1498.6
+2024-06,Brazil,Freight,397.9,385.4
+2024-06,Brazil,IT,249.8,245.9
+2024-06,Brazil,Marketing,334.9,321.6
+2024-06,Brazil,Raw materials,1377.7,1376.3
+2024-06,Brazil,Staff,1014.1,1040.5
+2024-06,Europe,Freight,518.1,529.7
+2024-06,Europe,IT,328.3,327.9
+2024-06,Europe,Marketing,412.3,428.8
+2024-06,Europe,Raw materials,1922.8,1891.8
+2024-06,Europe,Staff,1373.6,1387.3
+2024-06,India,Freight,364.3,364.6
+2024-06,India,IT,198.3,191.3
+2024-06,India,Marketing,241.3,250.1
+2024-06,India,Raw materials,1352.3,1302.2
+2024-06,India,Staff,804.4,809.3
+2024-06,North America,Freight,577.9,573.8
+2024-06,North America,IT,351.4,355.2
+2024-06,North America,Marketing,468.8,464.5
+2024-06,North America,Raw materials,2008.6,2049.5
+2024-06,North America,Staff,1560.9,1502.9
+2024-07,Brazil,Freight,418.3,410.4
+2024-07,Brazil,IT,254.3,246.6
+2024-07,Brazil,Marketing,326.2,322.5
+2024-07,Brazil,Raw materials,1499.6,1465.6
+2024-07,Brazil,Staff,1032.4,1043.5
+2024-07,Europe,Freight,499.4,499.3
+2024-07,Europe,IT,345,328.8
+2024-07,Europe,Marketing,409.8,430
+2024-07,Europe,Raw materials,1825.6,1783.4
+2024-07,Europe,Staff,1329.4,1391.3
+2024-07,India,Freight,366.7,365.7
+2024-07,India,IT,197.4,191.8
+2024-07,India,Marketing,257.9,250.9
+2024-07,India,Raw materials,1256.4,1305.9
+2024-07,India,Staff,798.5,811.6
+2024-07,North America,Freight,521.6,541
+2024-07,North America,IT,341.7,356.3
+2024-07,North America,Marketing,470.6,465.9
+2024-07,North America,Raw materials,2010.6,1932
+2024-07,North America,Staff,1450.2,1507.2
+2024-08,Brazil,Freight,428.1,435.5
+2024-08,Brazil,IT,246.2,247.3
+2024-08,Brazil,Marketing,315.6,323.4
+2024-08,Brazil,Raw materials,1593.9,1555.4
+2024-08,Brazil,Staff,1012.3,1046.4
+2024-08,Europe,Freight,490.9,484.8
+2024-08,Europe,IT,342.2,329.8
+2024-08,Europe,Marketing,436.4,431.3
+2024-08,Europe,Raw materials,1734.1,1731.4
+2024-08,Europe,Staff,1429.4,1395.2
+2024-08,India,Freight,350,338.7
+2024-08,India,IT,190.5,192.4
+2024-08,India,Marketing,256.2,251.6
+2024-08,India,Raw materials,1224.4,1209.7
+2024-08,India,Staff,836.8,813.9
+2024-08,North America,Freight,503.5,525.2
+2024-08,North America,IT,343.7,357.3
+2024-08,North America,Marketing,473.7,467.2
+2024-08,North America,Raw materials,1955.5,1875.6
+2024-08,North America,Staff,1502.6,1511.5
+2024-09,Brazil,Freight,457.4,460.8
+2024-09,Brazil,IT,252.1,248
+2024-09,Brazil,Marketing,328.9,324.4
+2024-09,Brazil,Raw materials,1713.6,1645.7
+2024-09,Brazil,Staff,1021.7,1049.4
+2024-09,Europe,Freight,488.1,502.2
+2024-09,Europe,IT,337.8,330.7
+2024-09,Europe,Marketing,437.3,432.5
+2024-09,Europe,Raw materials,1829.1,1793.5
+2024-09,Europe,Staff,1410.3,1399.2
+2024-09,India,Freight,312.8,311.6
+2024-09,India,IT,193.2,192.9
+2024-09,India,Marketing,258.6,252.3
+2024-09,India,Raw materials,1149.5,1113
+2024-09,India,Staff,780.4,816.2
+2024-09,North America,Freight,511.2,526.7
+2024-09,North America,IT,632,358.3
+2024-09,North America,Marketing,459.4,468.5
+2024-09,North America,Raw materials,1875.8,1881
+2024-09,North America,Staff,1482.4,1515.8
+2024-10,Brazil,Freight,452,450
+2024-10,Brazil,IT,251.9,248.7
+2024-10,Brazil,Marketing,337.6,325.3
+2024-10,Brazil,Raw materials,1643.1,1607.3
+2024-10,Brazil,Staff,1001.7,1052.4
+2024-10,Europe,Freight,507.3,503.6
+2024-10,Europe,IT,344.1,331.7
+2024-10,Europe,Marketing,412.4,433.7
+2024-10,Europe,Raw materials,1847.6,1798.6
+2024-10,Europe,Staff,1456.4,1403.2
+2024-10,India,Freight,290.4,303.1
+2024-10,India,IT,198.8,193.5
+2024-10,India,Marketing,254.5,253
+2024-10,India,Raw materials,1066.3,1082.7
+2024-10,India,Staff,813.5,818.5
+2024-10,North America,Freight,554.4,528.2
+2024-10,North America,IT,92.9,359.3
+2024-10,North America,Marketing,488.3,469.8
+2024-10,North America,Raw materials,1804.4,1886.3
+2024-10,North America,Staff,1578.9,1520.1
+2024-11,Brazil,Freight,419.3,415
+2024-11,Brazil,IT,248.8,249.4
+2024-11,Brazil,Marketing,324.1,326.2
+2024-11,Brazil,Raw materials,1490.1,1482.3
+2024-11,Brazil,Staff,1056.4,1055.3
+2024-11,Europe,Freight,471.6,488.9
+2024-11,Europe,IT,318.8,332.6
+2024-11,Europe,Marketing,446.6,434.9
+2024-11,Europe,Raw materials,1733.8,1746.1
+2024-11,Europe,Staff,1431.5,1407.1
+2024-11,India,Freight,309.1,294.6
+2024-11,India,IT,203.7,194
+2024-11,India,Marketing,252.3,253.7
+2024-11,India,Raw materials,1099.6,1052.1
+2024-11,India,Staff,793.9,820.8
+2024-11,North America,Freight,553.1,529.7
+2024-11,North America,IT,357,360.3
+2024-11,North America,Marketing,450,471.2
+2024-11,North America,Raw materials,1834.6,1891.6
+2024-11,North America,Staff,1557.4,1524.4
+2024-12,Brazil,Freight,404.6,392
+2024-12,Brazil,IT,259.7,250.1
+2024-12,Brazil,Marketing,326.5,327.1
+2024-12,Brazil,Raw materials,1416.3,1399.9
+2024-12,Brazil,Staff,1025.7,1058.3
+2024-12,Europe,Freight,514.8,506.4
+2024-12,Europe,IT,337,333.5
+2024-12,Europe,Marketing,425.9,436.2
+2024-12,Europe,Raw materials,1741.9,1808.7
+2024-12,Europe,Staff,1474.5,1411.1
+2024-12,India,Freight,287.6,286
+2024-12,India,IT,200.5,194.6
+2024-12,India,Marketing,263.7,254.4
+2024-12,India,Raw materials,985.2,1021.4
+2024-12,India,Staff,848.3,823.1
+2024-12,North America,Freight,572.5,548.7
+2024-12,North America,IT,371.5,361.3
+2024-12,North America,Marketing,452.2,472.5
+2024-12,North America,Raw materials,1924.8,1959.5
+2024-12,North America,Staff,1538.5,1528.7
