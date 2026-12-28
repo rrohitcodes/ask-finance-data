@@ -40,4 +40,5 @@ if asked and question.strip():
     except Blocked as e:
         st.error(str(e))
     st.markdown("**The query behind it**")
+    st.caption(f"Written by {ai.MODELS[ai.PROVIDER]}.")
     st.code(reply.sql, language="sql", wrap_lines=True)

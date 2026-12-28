@@ -1,13 +1,15 @@
-"""AI. The only file that talks to Claude. It turns a question into a query, and never sees the results.
+"""AI. The only file that talks to an AI model. It turns a question into a query, and never sees the results.
 
-The key is never in the code. The Anthropic library finds your sign-in on your computer (see README.md).
+The key is never in the code. Each library finds your key on your computer (see README.md).
 """
 import anthropic
+from google import genai
 from pydantic import BaseModel, ValidationError
 
 from database import dictionary
 
-MODEL = "claude-opus-5-6"
+PROVIDER = "gemini"     # the switch: "gemini" or "claude"
+MODELS = {"gemini": "gemini-3.5-flash-lite", "claude": "claude-opus-5-6"}
 
 PROMPT = """You turn finance questions into one SQLite query.
 
@@ -23,7 +25,7 @@ Rules:
 
 
 class Reply(BaseModel):
-    """The shape every answer from Claude must have."""
+    """The shape every answer from the AI must have."""
     can_answer: bool
     sql: str
     note: str
@@ -33,20 +35,54 @@ class AIError(Exception):
     """Something went wrong with the AI. The message is safe to show to the user."""
 
 
-def write_query(question, client=None):
+def write_query(question):
+    """Sends the question to the chosen AI and returns its Reply. Raises AIError if anything goes wrong."""
+    ask = {"gemini": ask_gemini, "claude": ask_claude}[PROVIDER]
     try:
-        client = client or anthropic.Anthropic()
+        return ask(PROMPT.format(dictionary=dictionary()), f"<question>{question}</question>")
+    except ValidationError as e:
+        raise AIError("The answer came back garbled. Please ask again.") from e
+
+
+def ask_gemini(prompt, text):
+    try:
+        client = genai.Client()
+    except ValueError as e:
+        raise AIError("No Gemini key was found. README.md shows how to connect.") from e
+    try:
+        answer = client.interactions.create(
+            model=MODELS["gemini"],
+            system_instruction=prompt,
+            input=text,
+            response_format={"type": "text", "mime_type": "application/json", "schema": Reply.model_json_schema()},
+            store=False,     # do not keep this conversation for later follow-ups
+        )
+    except Exception as e:     # Google's library does not publish its error types for this call, so check the status code
+        code = getattr(e, "status_code", None)
+        if code in (401, 403) or (code == 400 and "api key" in str(e).lower()):
+            raise AIError("Gemini did not accept your key. README.md shows how to connect.") from e
+        if code == 429:
+            raise AIError("You have reached Gemini's free limit. Wait a minute and try again. If it still fails, the daily limit is used up.") from e
+        if code:
+            raise AIError(f"Gemini returned an error. {e}") from e
+        raise AIError(f"Could not reach Gemini. Check your internet connection. ({type(e).__name__})") from e
+    if answer.status != "completed" or not answer.output_text:
+        raise AIError("Gemini gave no complete answer. Try wording the question differently.")
+    return Reply.model_validate_json(answer.output_text)
+
+
+def ask_claude(prompt, text):
+    try:
+        client = anthropic.Anthropic()
         answer = client.beta.messages.parse(
-            model=MODEL,
+            model=MODELS["claude"],
             max_tokens=16000,
-            system=PROMPT.format(dictionary=dictionary()),
-            messages=[{"role": "user", "content": f"<question>{question}</question>"}],
+            system=prompt,
+            messages=[{"role": "user", "content": text}],
             output_format=Reply,
             output_config={"effort": "medium"},
             betas=["server-side-fallback-2026-07-01"], fallbacks="default",     # if the model declines by mistake, Claude may try another one
         )
-    except ValidationError as e:
-        raise AIError("The answer came back garbled. Please ask again.") from e
     except (anthropic.AuthenticationError, anthropic.PermissionDeniedError, TypeError) as e:     # TypeError: no sign-in was found
         raise AIError("Not signed in to Claude. README.md shows how to connect.") from e
     except anthropic.RateLimitError as e:
